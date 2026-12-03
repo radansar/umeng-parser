@@ -1,4 +1,4 @@
-# `umeng-parser` — Umeng Analytics (`UMEnvelope`), Umeng ZID, Uyumao & U-APM Decryptor + Live `mitmproxy` Addon
+# Umeng Analytics (`UMEnvelope`), Umeng ZID, Uyumao & U-APM Decryptor + Live `mitmproxy` Addon
 
 A standalone, **zero-dependency** Python library, CLI, and live **`mitmproxy` / `mitmweb` / `mitmdump` addon** for decoding, decrypting, and re-encoding all four obfuscation and encryption layers used across the **Umeng & Uyumao** mobile analytics and anti-fraud SDK suite (`*.umeng.com`, `*.umengcloud.com`, `yumao.puata.info`).
 
